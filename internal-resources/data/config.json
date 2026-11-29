@@ -1,0 +1,175 @@
+{
+  "org": {
+    "friendlyName": "Modular Curriculum All Courses",
+    "name": "modular-curriculum-all-courses"
+  },
+  "repo": {
+    "friendlyName": "Express Readiness Lab",
+    "name": "express-readiness-lab",
+    "type": "Lab",
+    "about": "In this lab, you will practice the JavaScript skills you need before learning Express. You will read nested objects, fix common mistakes, and write callback functions that receive two objects. You will use Node.js, but you do not need to install Express or any other packages.",
+    "starterCode": "",
+    "solutionCode": "",
+    "deployedSite": ""
+  },
+  "courses": [
+    {
+      "name": "fallback",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Create your workspace and run JavaScript with Node.js",
+          "learningObjective": "Create your workspace and run JavaScript with Node.js",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 5
+        },
+        {
+          "friendlyName": "Working with Objects",
+          "dirName": "working-with-objects",
+          "type": "Content",
+          "skill": "Read nested properties and pass object values to functions",
+          "learningObjective": "Read nested properties and pass object values to functions",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 12
+        },
+        {
+          "friendlyName": "Debugging JavaScript",
+          "dirName": "debugging-javascript",
+          "type": "Content",
+          "skill": "Fix seven mistakes involving objects, functions and callbacks",
+          "learningObjective": "Fix seven mistakes involving objects, functions and callbacks",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 12
+        },
+        {
+          "friendlyName": "Building Callback Functions",
+          "dirName": "building-callback-functions",
+          "type": "Content",
+          "skill": "Pass functions as arguments and use callbacks with two parameters",
+          "learningObjective": "Pass functions as arguments and use callbacks with two parameters",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 15
+        },
+        {
+          "friendlyName": "Putting It All Together",
+          "dirName": "putting-it-all-together",
+          "type": "Content",
+          "skill": "Read request-like objects and call a response method inside a callback",
+          "learningObjective": "Read request-like objects and call a response method inside a callback",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 12
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    },
+    {
+      "name": "seb",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Create your workspace and run JavaScript with Node.js",
+          "learningObjective": "Create your workspace and run JavaScript with Node.js",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 5
+        },
+        {
+          "friendlyName": "Working with Objects",
+          "dirName": "working-with-objects",
+          "type": "Content",
+          "skill": "Read nested properties and pass object values to functions",
+          "learningObjective": "Read nested properties and pass object values to functions",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 12
+        },
+        {
+          "friendlyName": "Debugging JavaScript",
+          "dirName": "debugging-javascript",
+          "type": "Content",
+          "skill": "Fix seven mistakes involving objects, functions and callbacks",
+          "learningObjective": "Fix seven mistakes involving objects, functions and callbacks",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 12
+        },
+        {
+          "friendlyName": "Building Callback Functions",
+          "dirName": "building-callback-functions",
+          "type": "Content",
+          "skill": "Pass functions as arguments and use callbacks with two parameters",
+          "learningObjective": "Pass functions as arguments and use callbacks with two parameters",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 15
+        },
+        {
+          "friendlyName": "Putting It All Together",
+          "dirName": "putting-it-all-together",
+          "type": "Content",
+          "skill": "Read request-like objects and call a response method inside a callback",
+          "learningObjective": "Read request-like objects and call a response method inside a callback",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 12
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    }
+  ]
+}

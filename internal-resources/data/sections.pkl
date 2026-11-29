@@ -1,0 +1,52 @@
+import "https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/static/v2/pkl/template.pkl" as Template
+
+setup = new Template.Microlesson {
+  friendlyName = "Setup"
+  dirName = "setup"
+  type = "Content"
+  skill = "Create your workspace and run JavaScript with Node.js"
+  learningObjective = "Create your workspace and run JavaScript with Node.js"
+  videoUrl = ""
+  estimatedDeliveryTimeInMinutes = 5
+}
+
+workingWithObjects = new Template.Microlesson {
+  friendlyName = "Working with Objects"
+  dirName = "working-with-objects"
+  type = "Content"
+  skill = "Read nested properties and pass object values to functions"
+  learningObjective = "Read nested properties and pass object values to functions"
+  videoUrl = ""
+  estimatedDeliveryTimeInMinutes = 12
+}
+
+debuggingJavaScript = new Template.Microlesson {
+  friendlyName = "Debugging JavaScript"
+  dirName = "debugging-javascript"
+  type = "Content"
+  skill = "Fix seven mistakes involving objects, functions and callbacks"
+  learningObjective = "Fix seven mistakes involving objects, functions and callbacks"
+  videoUrl = ""
+  estimatedDeliveryTimeInMinutes = 12
+}
+
+buildingCallbackFunctions = new Template.Microlesson {
+  friendlyName = "Building Callback Functions"
+  dirName = "building-callback-functions"
+  type = "Content"
+  skill = "Pass functions as arguments and use callbacks with two parameters"
+  learningObjective = "Pass functions as arguments and use callbacks with two parameters"
+  videoUrl = ""
+  estimatedDeliveryTimeInMinutes = 15
+}
+
+puttingItAllTogether = new Template.Microlesson {
+  friendlyName = "Putting It All Together"
+  dirName = "putting-it-all-together"
+  type = "Content"
+  skill = "Read request-like objects and call a response method inside a callback"
+  learningObjective = "Read request-like objects and call a response method inside a callback"
+  videoUrl = ""
+  estimatedDeliveryTimeInMinutes = 12
+}
+
